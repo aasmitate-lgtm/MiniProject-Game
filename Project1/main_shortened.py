@@ -14,6 +14,8 @@ yours = youDict[you]
 
 print(f"You choose {reverseDict[yours]}\ncomputer choose {reverseDict[computer]}")
 
+
+# Made This code using some logic seen in winning and loosing
 if(computer == yours):
     print("It is Draw")
 
